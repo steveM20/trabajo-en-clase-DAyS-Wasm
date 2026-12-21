@@ -33,6 +33,10 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Components/EnergíaPanel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFbmVyZ8OtYVBhbmVsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Components/Mascota.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xNYXNjb3RhLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
@@ -53,12 +57,28 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xUYXNrU3VtbWFyeS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/CargaEstudiantes.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FyZ2FFc3R1ZGlhbnRlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/CargaTareas.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FyZ2FUYXJlYXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/CicloVida.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2ljbG9WaWRhLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/Counter.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/MonitorEstudiante.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9uaXRvckVzdHVkaWFudGUucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/NotFound.razor]
@@ -75,6 +95,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Pages/Weather.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/Shared/DetalleEstudiante.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXERldGFsbGVFc3R1ZGlhbnRlLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Documentos/EPN/8vo Semestre 2026B/Diseño de Aplicaciones y Servicios Web/Trabajo en Clase/MiPrimeraAppWasm/MiPrimeraAppWasm/_Imports.razor]

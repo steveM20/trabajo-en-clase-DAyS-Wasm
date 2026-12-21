@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiPrimeraAppWasm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+665a18b022e1f125b8825ce8e505a11ce17db25d")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiPrimeraAppWasm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiPrimeraAppWasm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
